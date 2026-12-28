@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover" />
+  <title>Big’s Beach Adventure</title>
+  <meta name="theme-color" content="#8fd0fb" />
+  <meta name="description" content="Um jogo de combinar peças na praia, com o cachorro Big." />
+  <link rel="manifest" href="./manifest.webmanifest" />
+  <link rel="icon" href="./icons/icon-192.png" />
+  <link rel="apple-touch-icon" href="./icons/apple-touch-icon.png" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <style>
+    #splash { position: fixed; inset: 0; z-index: 99; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 14px;
+      background: #c4ecff; color: #572a72; font: bold 1.4rem system-ui, sans-serif; text-align: center; transition: opacity .4s; }
+    #splash img { width: 150px; border-radius: 34px; image-rendering: pixelated; }
+    #splash.hide { opacity: 0; pointer-events: none; }
+  </style>
+  <link rel="stylesheet" href="./app.css" />
+</head>
+<body>
+  <div id="splash"><img src="./icons/icon-192.png" alt="" />Big’s Beach Adventure<small>Carregando a praia…</small></div>
+  <div id="root"></div>
+  <script type="module" src="./app.js"></script>
+</body>
+</html>
